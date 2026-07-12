@@ -50,7 +50,7 @@ const variants = {
   }
 };
 
-export function SlideWrapper({ children, className, bgColor = 'bg-[#FFFF00]', direction = 1 }: SlideWrapperProps) {
+export const SlideWrapper: React.FC<SlideWrapperProps> = ({ children, className, bgColor = 'bg-[#FFFF00]', direction = 1 }) => {
   return (
     <motion.div
       custom={direction}
